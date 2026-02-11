@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Form with Captcha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="myForm">
+        <input type="text" id="firstName" placeholder="First Name" required>
+        <input type="text" id="lastName" placeholder="Last Name" required>
+
+        <div id="extraSection" class="hidden">
+            <div class="captcha-box" id="captchaText"></div>
+            <input type="text" id="captchaInput" placeholder="Enter Captcha">
+            <input type="tel" id="phoneNumber" placeholder="Phone Number">
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
